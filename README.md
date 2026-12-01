@@ -1,5 +1,9 @@
 **🇪🇨 Español | [🇺🇸 English](README.en.md)**
 
+<p align="center">
+  <img src="profile.webp.png" width="180" alt="Foto profesional">
+</p>
+
 # 👋 Hola, soy José Leonardo Uyaguari Espinoza
 
 ### Full Stack Developer | .NET Developer | Systems Analyst
