@@ -197,6 +197,15 @@ Estoy abierto a oportunidades profesionales, colaboración en proyectos y conver
 
 🔗 [joseleonardo1976](https://github.com/joseleonardo1976)
 
+### LinkedIn
+
+🔗 [Perfil de LinkedIn](https://www.linkedin.com/in/jose-leonardo-uyaguari-espinoza-953691121/)
+
+### Correo electrónico
+
+- [joseleonardo1976@gmail.com](mailto:joseleonardo1976@gmail.com)
+- [joseleonardo1976@hotmail.com](mailto:joseleonardo1976@hotmail.com)
+
 ### Ubicación
 
 📍 Guayaquil, Ecuador.
