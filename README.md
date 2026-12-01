@@ -161,6 +161,28 @@ Las siguientes tecnologías y metodologías forman parte de mis competencias té
 
 ---
 
+## 🎓 Certificaciones y formación continua
+
+Como parte de mi compromiso con el aprendizaje continuo y la actualización profesional, he completado programas de formación especializados en desarrollo de software, Microsoft Power Platform y bases de datos.
+
+### 🟣 Udemy
+
+| Curso | Plataforma | Certificado |
+|---|---|---|
+| Power Apps - Curso Completo de Microsoft Power Apps | Udemy | [Ver certificado ↗](https://www.udemy.com/certificate/UC-0cafdc02-17af-4cc6-8b83-1c889ccf0b1c/) |
+| Curso de Microsoft Power Automate para Principiantes | Udemy | [Ver certificado ↗](https://www.udemy.com/certificate/UC-126e380a-2a62-4723-a659-2a935fd0af7f/) |
+| Master API RESTful con ASP.NET Core Web API (.NET 9) | Udemy | [Ver certificado ↗](https://www.udemy.com/certificate/UC-a7a74cc9-aff1-42be-8ae8-a988d6988e50/) |
+
+### 🏅 Microsoft Learn
+
+| Logro de aprendizaje | Plataforma | Credencial |
+|---|---|---|
+| Write advanced Transact-SQL queries | Microsoft Learn | [Ver logro ↗](https://learn.microsoft.com/en-us/users/joseleonardouyaguariespinoza-7685/achievements/82dalqbw) |
+| Program with Transact-SQL | Microsoft Learn | [Ver logro ↗](https://learn.microsoft.com/en-us/users/joseleonardouyaguariespinoza-7685/achievements/cyenbac9) |
+| Query and modify data with Transact-SQL | Microsoft Learn | [Ver logro ↗](https://learn.microsoft.com/en-us/users/joseleonardouyaguariespinoza-7685/achievements/9rpfb4bu) |
+
+---
+
 ## 🎯 Roadmap profesional
 
 Próximas iniciativas y áreas de evolución profesional:
